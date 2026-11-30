@@ -16,6 +16,25 @@ The repositories below are an assessment kit, the governance framework it report
 | [**LLM Prompt Injection Fuzzer**](https://github.com/thenayanhazra/llm-prompt-injection-fuzzer) | How often does this model follow an attacker instead of its instructions? Runs 42 injection techniques across six categories and reports bypass rates per category. | Python |
 | [**Security Career Paths**](https://github.com/thenayanhazra/security-career-paths) | Where should someone start in security, and how do they grow? Seventeen paths across defence, offence, engineering, governance and AI security, with entry routes, progression, certifications and free resources for beginners and intermediates. | Guide |
 
+### How the AI security suite connects
+
+```mermaid
+flowchart LR
+  subgraph Tools["Four testing layers"]
+    direction TB
+    T1["AI Threat Modelling Engine<br/>Architecture and IaC"]
+    T2["agentlint<br/>Instruction files and configs"]
+    T3["MCP Adversarial Harness<br/>MCP tool servers"]
+    T4["LLM Prompt Injection Fuzzer<br/>Model and prompts"]
+  end
+
+  A["AI Security Assessment<br/>Orchestrator and<br/>executive report"]
+  G["AI Security Governance<br/>34 controls, KRIs and<br/>board reporting"]
+
+  T1 & T2 & T3 & T4 --> A
+  A -- "maps findings" --> G
+```
+
 ## What I focus on
 
 - **AI and agent security.** Prompt injection, tool and supply-chain trust, and the guardrails that hold up in production.
