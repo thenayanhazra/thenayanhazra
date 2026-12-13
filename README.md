@@ -2,7 +2,7 @@
 
 Security leader. I work where AI systems meet real infrastructure, and where risk has to be explained to a board as clearly as it is fixed in code.
 
-The repositories below are an assessment kit, the governance framework it reports against, the tools it runs, and a guide for people building a career in the field. Each one began as a question I wanted answered with evidence rather than opinion.
+The repositories below are an assessment kit, the governance framework it reports against, the tools it runs, a guide for people building a career in the field, and a hybrid job-discovery and fitment engine. Each one began as a question I wanted answered with evidence rather than opinion.
 
 ## Selected work
 
@@ -14,7 +14,8 @@ The repositories below are an assessment kit, the governance framework it report
 | [**MCP Adversarial Harness**](https://github.com/thenayanhazra/mcp-adversarial-harness) | Can a tool server talk an AI agent into acting against its user? Probes MCP servers for prompt injection, tool poisoning and confused-deputy attacks, with SARIF output. | Python |
 | [**agentlint**](https://github.com/thenayanhazra/agentlint) | Is the instruction file your agent just loaded safe to trust? A static analyser for SKILL.md, AGENTS.md, IDE rules and MCP configs that catches hidden Unicode, override attempts and exfiltration patterns. | Rust · GitHub Action |
 | [**LLM Prompt Injection Fuzzer**](https://github.com/thenayanhazra/llm-prompt-injection-fuzzer) | How often does this model follow an attacker instead of its instructions? Runs 42 injection techniques across six categories and reports bypass rates per category. | Python |
-| [**Security Career Paths**](https://github.com/thenayanhazra/security-career-paths) | Where should someone start in security, and how do they grow? Eighteen paths across defence, offence, engineering, governance and AI security, with entry routes, progression, certifications and free resources for beginners and intermediates. ([Live site](https://thenayanhazra.github.io/security-career-paths/)) | Guide |
+| [**Security Career Paths**](https://github.com/thenayanhazra/security-career-paths) | Where should someone start in security, and how do they grow? Twenty paths across defence, offence, engineering, governance and AI security, with entry routes, progression, certifications, a 40-question interview prep hub and free resources for beginners and intermediates. ([Live site](https://thenayanhazra.github.io/security-career-paths/)) | Guide |
+| [**AI Job Crawler**](https://github.com/thenayanhazra/ai-job-crawler) | Which open roles actually fit my profile and resume without manual board-hopping? Crawls public ATS boards and remote feeds and scores roles with a hybrid deterministic and BYOK LLM engine, runnable via CLI or zero-install browser GUI. ([Live web GUI](https://thenayanhazra.github.io/ai-job-crawler/)) | Python · FastAPI · Pages |
 
 ### How the AI security suite connects
 
